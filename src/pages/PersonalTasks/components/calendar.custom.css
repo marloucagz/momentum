@@ -1,0 +1,25 @@
+.rbc-calendar {
+  @apply bg-transparent text-foreground rounded-lg;
+}
+
+.rbc-event {
+  @apply bg-primary text-primary-foreground rounded px-1 py-[2px] text-xs;
+}
+
+.rbc-toolbar {
+  @apply flex justify-between items-center p-2;
+}
+
+.rbc-toolbar button {
+  @apply px-2 py-1 rounded-md bg-muted hover:bg-accent transition;
+}
+
+.rbc-off-range-bg {
+  @apply bg-card/10;
+}
+.rbc-today {
+  @apply bg-card/10;
+}
+
+.rbc-btn-group {
+}

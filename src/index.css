@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  height: 100%;
+  width: 100%;
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  display: block;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 120 1% 96%;
+    --foreground: 216 7% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 216 7% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 216 7% 15%;
+
+    --primary: 202 100% 50%; /* celestial-blue */
+    --primary-foreground: 0 0% 100%; /* white text on primary */
+
+    --secondary: 240 46% 31%; /* royal-blue-traditional */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 206 30% 90%;
+    --muted-foreground: 216 7% 30%;
+
+    --accent: 39 100% 50%; /* orange-web */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --info: 210 100% 50%; /* bright blue */
+    --info-foreground: 0 0% 100%;
+
+    --success: 142 72% 29%; /* green */
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%; /* yellow/orange */
+    --warning-foreground: 0 0% 10%;
+
+    /* === BACKGROUND VARIANTS === */
+    --background-soft: 206 100% 98%; /* lighter variant of background */
+    --background-alt: 200 10% 92%; /* alternative background */
+
+    --border: 216 7% 85%;
+    --input: 216 7% 85%;
+    --ring: 202 100% 50%;
+
+    --chart-1: 202 100% 50%; /* celestial-blue */
+    --chart-2: 39 100% 50%; /* orange */
+    --chart-3: 160 84% 39%; /* green */
+    --chart-4: 340 82% 52%; /* pink/red */
+    --chart-5: 50 100% 50%; /* yellow */
+    --radius: 0.5rem;
+  }
+  .dark {
+    --background: 120 0% 0%; /* raisin-black */
+    --foreground: 206 100% 96%;
+
+    --card: 120 1% 5%;
+    --card-foreground: 206 100% 96%;
+
+    --popover: 240 46% 20%;
+    --popover-foreground: 206 100% 96%;
+
+    --primary: 173 100% 58%;
+    --primary-foreground: 173 30% 10%;
+
+    --secondary: 240 46% 36%;
+    --secondary-foreground: 206 100% 96%;
+
+    --muted: 240 10% 20%;
+    --muted-foreground: 206 100% 80%;
+
+    --accent: 39 100% 55%;
+    --accent-foreground: 216 7% 15%;
+
+    --destructive: 350 90% 61%;
+    --destructive-foreground: 216 7% 15%;
+
+    --info: 199 93% 60%; /* bright blue */
+    --info-foreground: 0 0% 100%;
+
+    --success: 136 90% 61%; /* green */
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%; /* yellow/orange */
+    --warning-foreground: 0 0% 10%;
+
+    --border: 240 10% 25%;
+    --input: 206 100% 96%;
+    --ring: 173 100% 58%;
+
+    --chart-1: 202 100% 60%;
+    --chart-2: 39 100% 60%;
+    --chart-3: 160 84% 43%;
+    --chart-4: 340 82% 62%;
+    --chart-5: 50 100% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html,
+  body {
+    @apply bg-background text-foreground;
+  }
+}
